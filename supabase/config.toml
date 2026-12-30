@@ -1,0 +1,3 @@
+# Minimal Supabase CLI config. The workflow only pushes migrations;
+# Auth settings (such as "Confirm email") are changed in the Supabase dashboard.
+project_id = "military_radio_guide"

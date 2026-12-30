@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Military Radio Guide</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Military Radio Guide</h1>
+    <button id="logout" type="button" hidden>Log out</button>
+  </header>
+
+  <main>
+    <p id="message" role="status"></p>
+
+    <section id="auth-view" class="forms" hidden>
+      <form id="login-form">
+        <h2>Log in</h2>
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" autocomplete="email" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <button type="submit">Log in</button>
+      </form>
+
+      <form id="signup-form">
+        <h2>Sign up</h2>
+        <label for="signup-email">Email</label>
+        <input id="signup-email" name="email" type="email" autocomplete="email" required>
+        <label for="signup-password">Password (at least 6 characters)</label>
+        <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="6" required>
+        <p class="notice"><strong>Notice:</strong> Logins are recorded. Each time you log in, your email address and the time are saved.</p>
+        <button type="submit">Sign up</button>
+      </form>
+    </section>
+
+    <section id="guide-view" hidden>
+      <label for="search">Search radios and troubleshooting steps</label>
+      <input id="search" type="search" placeholder="Radio name, problem, fix…">
+      <p id="count" role="status"></p>
+      <div id="guides"></div>
+    </section>
+
+    <noscript>This site needs JavaScript to log you in.</noscript>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"
+    integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p"
+    crossorigin="anonymous"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
